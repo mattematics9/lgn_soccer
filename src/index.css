@@ -15,7 +15,8 @@
   
   /* Buttons */
   #register-now-btn,
-  #why-lgn-btn{
+  #why-lgn-btn,
+  #intramural-btn{
     border-style: solid;
     border-width: 1px;
     border-radius: 80px;
@@ -29,13 +30,15 @@
     border-color: red;
   }
 
-  #why-lgn-btn{
+  #why-lgn-btn,
+  #intramural-btn{
     background-color: transparent;
     border-color: white;
   }
 
   #register-now-btn:hover,
-  #why-lgn-btn:hover{
+  #why-lgn-btn:hover,
+  #intramural-btn:hover{
     opacity: .8;
   }
   

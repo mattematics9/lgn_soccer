@@ -44,7 +44,7 @@ const Resources = () => {
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td><a href='forms_and_documents/lgn_fall2024_schedule.pdf' target='_blank'>FALL 2024 INTRAMURAL SCHEDULE</a></td>
+                                    <td><a href='forms_and_documents/lgn-intramural-fall-2026.pdf' target='_blank'>FALL 2026 INTRAMURAL SCHEDULE</a></td>
                                 </tr>
                                 <tr>
                                     <td><a href='forms_and_documents/usys-medical-release.pdf' target='_blank'>MEDICAL RELEASE FORM (USYS)</a></td>
